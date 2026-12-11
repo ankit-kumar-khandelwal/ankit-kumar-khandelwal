@@ -1,51 +1,58 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,100:0891B2&height=200&section=header&text=Ankit%20Kumar%20Khandelwal&fontSize=34&fontColor=FFFFFF&fontAlignY=40&desc=Software%20Engineer%20%7C%20Backend%20Developer%20%7C%20Open%20Source&descSize=15&descAlignY=62" width="100%" alt="Ankit Kumar Khandelwal - Backend Software Engineer and Open Source Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0D1117&height=210&section=header&text=Ankit%20Kumar%20Khandelwal&fontSize=34&fontColor=FFFFFF&fontAlignY=40&desc=Backend%20Engineer%20%7C%20Open%20Source%20Creator&descSize=16&descAlignY=62" width="100%" alt="Ankit Kumar Khandelwal - Backend Engineer and Open Source Creator" />
 
-**Building scalable systems, reliable APIs, and open-source developer tools.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Reliable+Backend+Systems;System+Design+and+Software+Architecture;Creator+and+Maintainer+of+TracerNest;Engineering+Scalable+Developer+Tools" alt="Backend engineering and system design" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ankit-khandelwal-3068a9194/)
-[![TracerNest](https://img.shields.io/badge/TracerNest-Website-0891B2?style=flat-square)](https://tracernest.info/)
-[![GitHub](https://img.shields.io/github/followers/ankit-kumar-khandelwal?style=flat-square&logo=github&label=Follow)](https://github.com/ankit-kumar-khandelwal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-khandelwal-3068a9194/)
+[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ankit-kumar-khandelwal)
+[![TracerNest](https://img.shields.io/badge/TracerNest-0891B2?style=for-the-badge&logo=activity&logoColor=white)](https://tracernest.info/)
+[![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ankit-kumar-khandelwal)
 
 </div>
 
+---
+
 ## About Me
 
-I'm **Ankit Kumar Khandelwal**, a Software Development Engineer
-and open-source developer specializing in **Backend Engineering,
-Node.js, TypeScript, System Design, and Application Observability**.
+I'm **Ankit Kumar Khandelwal**, a Software Development Engineer,
+Backend Developer, and Open-Source Creator based in India.
 
-My engineering interests revolve around building scalable backend
-architecture, high-performance REST APIs, efficient database
-systems, and secure production applications.
+I specialize in **Node.js, TypeScript, Backend Engineering,
+System Design, Database Architecture, and Application Observability**.
 
-I'm also the creator and maintainer of **TracerNest**, an open-source,
-self-hosted logging and observability platform focused on simplifying
-production debugging and application monitoring.
+My work focuses on designing scalable backend systems, developing secure
+and performant REST APIs, optimizing production infrastructure, and
+building developer tools that solve real engineering challenges.
 
-I believe in writing software that is reliable, maintainable,
-secure, and observable by design.
+I'm the creator and maintainer of **TracerNest**, a privacy-first,
+self-hosted open-source logging and observability toolkit.
+
+> Build software that is reliable, secure, maintainable,
+> and observable by design.
+
+---
 
 ## Technical Expertise
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,ts,express,postgres,mysql,redis,aws,docker&theme=dark" alt="Node.js, TypeScript, Express.js, PostgreSQL, MySQL, Redis, AWS and Docker" />
+<img src="https://skillicons.dev/icons?i=nodejs,ts,postgres,mysql,redis,aws,docker&theme=dark" alt="Node.js, TypeScript, PostgreSQL, MySQL, Redis, AWS and Docker" />
 
 </div>
 
-| Engineering Domain | Technologies & Expertise |
+| Domain | Expertise |
 | :--- | :--- |
-| Backend Development | Node.js, TypeScript, JavaScript, Express.js |
-| API Engineering | REST APIs, Authentication, RBAC, Payment Integrations |
-| Database Engineering | PostgreSQL, MySQL, MongoDB, SQLite |
-| System Design | Distributed Systems, Redis Caching, Concurrency |
-| Cloud & DevOps | AWS, Linux, Docker, Nginx, CI/CD |
-| Frontend Development | React.js, Redux Toolkit, Tailwind CSS |
+| Backend Engineering | Node.js, TypeScript, JavaScript, Express.js |
+| System Architecture | System Design, Distributed Systems, Caching, Concurrency |
+| Database Engineering | PostgreSQL, MySQL, MongoDB, SQLite, Query Optimization |
+| Cloud & DevOps | AWS, Linux, Nginx, Docker, CI/CD |
+| Application Security | Authentication, Authorization, RBAC, Data Privacy |
 | Observability | Structured Logging, HTTP Monitoring, Health Diagnostics |
-| Software Security | Secure Architecture, Data Privacy, Access Control |
+| Frontend | React.js, Redux Toolkit, Tailwind CSS |
+
+---
 
 ## Featured Open-Source Project
 
@@ -53,98 +60,152 @@ secure, and observable by design.
 
 <h2>TracerNest</h2>
 
-**Privacy-first, self-hosted logging and application observability.**
+**Observe. Debug. Understand.**
 
-[![npm version](https://img.shields.io/npm/v/tracernest-logger?style=flat-square&logo=npm)](https://www.npmjs.com/package/tracernest-logger)
-[![npm downloads](https://img.shields.io/npm/dw/tracernest-logger?style=flat-square&color=0891B2)](https://www.npmjs.com/package/tracernest-logger)
-[![GitHub stars](https://img.shields.io/github/stars/ankit-kumar-khandelwal/tracernest-logger?style=flat-square)](https://github.com/ankit-kumar-khandelwal/tracernest-logger)
-[![License](https://img.shields.io/github/license/ankit-kumar-khandelwal/tracernest-logger?style=flat-square)](https://github.com/ankit-kumar-khandelwal/tracernest-logger)
+*Privacy-first, self-hosted logging and production observability.*
+
+[![npm version](https://img.shields.io/npm/v/tracernest-logger?style=flat-square&logo=npm&color=0891B2)](https://www.npmjs.com/package/tracernest-logger)
+[![Downloads](https://img.shields.io/npm/dm/tracernest-logger?style=flat-square&color=3FB950)](https://www.npmjs.com/package/tracernest-logger)
+[![License](https://img.shields.io/github/license/ankit-kumar-khandelwal/tracernest-logger?style=flat-square&color=58A6FF)](https://github.com/ankit-kumar-khandelwal/tracernest-logger)
 
 </div>
 
-TracerNest is an open-source observability toolkit designed
-to help developers understand application behaviour,
-monitor HTTP traffic, troubleshoot production issues,
-and manage application logs without relying on external
-logging infrastructure.
+TracerNest is an open-source developer tool built to simplify
+production debugging, centralized application logging,
+HTTP request monitoring, and real-time server diagnostics.
 
-### Core Capabilities
-
-- Centralized and structured application logging
-- HTTP request and response monitoring
-- Real-time application and server health diagnostics
-- Embedded observability dashboard
-- Self-hosted, privacy-first architecture
+- Self-hosted observability and data ownership
+- Embedded application monitoring dashboard
+- Request and response inspection
+- Structured logging and production debugging
 - Sensitive data redaction and access controls
-- Node.js and Laravel ecosystem integration
+- Flexible database storage
+- Node.js and Laravel ecosystem
 
 <div align="center">
 
-[Website](https://tracernest.info/) ·
+[Official Website](https://tracernest.info/) ·
 [Source Code](https://github.com/ankit-kumar-khandelwal/tracernest-logger) ·
 [npm Package](https://www.npmjs.com/package/tracernest-logger) ·
-[Adoption Statistics](https://tracernest.info/stats/)
+[Live Adoption Stats](https://tracernest.info/stats/)
 
 </div>
+
+### Project Statistics
+
+<div align="center">
+
+[![Weekly Downloads](https://img.shields.io/npm/dw/tracernest-logger?style=for-the-badge&label=Weekly%20Downloads&color=0891B2)](https://www.npmjs.com/package/tracernest-logger)
+[![Monthly Downloads](https://img.shields.io/npm/dm/tracernest-logger?style=for-the-badge&label=Monthly%20Downloads&color=3FB950)](https://www.npmjs.com/package/tracernest-logger)
+
+[![Stars](https://img.shields.io/github/stars/ankit-kumar-khandelwal/tracernest-logger?style=for-the-badge&logo=github&color=E3B341)](https://github.com/ankit-kumar-khandelwal/tracernest-logger/stargazers)
+[![Forks](https://img.shields.io/github/forks/ankit-kumar-khandelwal/tracernest-logger?style=for-the-badge&logo=github&color=58A6FF)](https://github.com/ankit-kumar-khandelwal/tracernest-logger/forks)
+[![Contributors](https://img.shields.io/github/contributors/ankit-kumar-khandelwal/tracernest-logger?style=for-the-badge&color=8957E5)](https://github.com/ankit-kumar-khandelwal/tracernest-logger/graphs/contributors)
+
+<a href="https://star-history.com/#ankit-kumar-khandelwal/tracernest-logger&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ankit-kumar-khandelwal/tracernest-logger&type=Date&theme=dark" />
+    <img src="https://api.star-history.com/svg?repos=ankit-kumar-khandelwal/tracernest-logger&type=Date" width="100%" alt="TracerNest GitHub star growth history" />
+  </picture>
+</a>
+
+</div>
+
+---
 
 ## Engineering Focus
 
-- Scalable backend architecture and system design
-- Distributed caching and concurrency management
-- Database optimization and query performance
-- Production application monitoring and observability
-- Secure API development and authentication
-- Cloud infrastructure and deployment automation
-- Open-source software engineering
-- Application reliability and performance benchmarking
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Open-Source Engineering
+**Backend & Architecture**
 
-I actively build and maintain developer-focused open-source
-software with an emphasis on:
+- Scalable API design
+- Distributed caching
+- Concurrency management
+- Database architecture
 
-- Transparent development and engineering practices
-- Software security and responsible disclosure
-- Reproducible performance benchmarks
-- Meaningful technical documentation
-- Community-driven development
-- Long-term maintainability
+</td>
+<td width="50%" valign="top">
 
-## GitHub Activity
+**Reliability & Performance**
+
+- Production observability
+- Query optimization
+- Performance benchmarking
+- Secure software engineering
+
+</td>
+</tr>
+</table>
+
+---
+
+## GitHub Analytics
 
 <div align="center">
 
-[![Followers](https://img.shields.io/github/followers/ankit-kumar-khandelwal?style=flat-square&logo=github&label=Followers)](https://github.com/ankit-kumar-khandelwal?tab=followers)
-[![TracerNest Stars](https://img.shields.io/github/stars/ankit-kumar-khandelwal/tracernest-logger?style=flat-square&label=TracerNest%20Stars)](https://github.com/ankit-kumar-khandelwal/tracernest-logger)
-[![TracerNest Forks](https://img.shields.io/github/forks/ankit-kumar-khandelwal/tracernest-logger?style=flat-square&label=TracerNest%20Forks)](https://github.com/ankit-kumar-khandelwal/tracernest-logger)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ankit-kumar-khandelwal&theme=github_dark" width="98%" alt="GitHub contribution activity overview" />
 
-[Repositories](https://github.com/ankit-kumar-khandelwal?tab=repositories) ·
-[Contributions](https://github.com/ankit-kumar-khandelwal#contribution-activity) ·
-[Open-Source Projects](https://github.com/ankit-kumar-khandelwal?tab=repositories)
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ankit-kumar-khandelwal&theme=github_dark" width="48%" alt="Repositories by programming language" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ankit-kumar-khandelwal&theme=github_dark" width="48%" alt="Most used programming languages by commits" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ankit-kumar-khandelwal&theme=github_dark" width="48%" alt="GitHub account statistics" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ankit-kumar-khandelwal&theme=github_dark&utcOffset=5.5" width="48%" alt="GitHub productive time distribution" />
 
 </div>
 
+### Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=ankit-kumar-khandelwal&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="98%" alt="GitHub contribution streak" />
+
+</div>
+
+### Open-Source Community
+
+<div align="center">
+
+[![Followers](https://img.shields.io/github/followers/ankit-kumar-khandelwal?style=flat-square&logo=github&color=58A6FF)](https://github.com/ankit-kumar-khandelwal?tab=followers)
+[![Public Repositories](https://img.shields.io/badge/Public-Repositories-238636?style=flat-square&logo=github)](https://github.com/ankit-kumar-khandelwal?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=ankit-kumar-khandelwal&color=0891b2&style=flat-square&label=Profile+Visits)](https://github.com/ankit-kumar-khandelwal)
+
+</div>
+
+---
+
 ## Education
 
-**Bachelor of Technology — Computer Science and Engineering**
+**Bachelor of Technology in Computer Science and Engineering**
 
 College of Technology and Engineering (CTAE), Udaipur, India.
 
+---
+
 ## Connect & Collaborate
 
-I'm interested in backend engineering, software architecture,
-open-source collaboration, developer infrastructure,
-and solving meaningful engineering challenges.
+Interested in backend engineering, distributed systems, open-source
+development, application observability, and developer infrastructure.
+
+Always open to meaningful technical discussions and collaboration.
 
 <div align="center">
 
 [LinkedIn](https://www.linkedin.com/in/ankit-khandelwal-3068a9194/) ·
 [GitHub](https://github.com/ankit-kumar-khandelwal) ·
 [TracerNest](https://tracernest.info/) ·
-[GitHub Sponsors](https://github.com/sponsors/ankit-kumar-khandelwal)
+[Support My Work](https://github.com/sponsors/ankit-kumar-khandelwal)
 
 **Build with purpose. Engineer with precision.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:0B1120&height=80&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0D1117&height=90&section=footer" width="100%" alt="" />
 
 </div>
